@@ -1,0 +1,6 @@
+# SteamIO runtime data (SQLite database, WAL files)
+data/
+
+# Python
+__pycache__/
+*.pyc
